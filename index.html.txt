@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Profile</title>
+    <meta name="description" content="Mon profil en HTML & CSS, publié avec GitHub Pages." />
+
+    <!-- Open Graph (partage Facebook/WhatsApp etc.) -->
+    <meta property="og:title" content="My Profile" />
+    <meta property="og:description" content="Mon profil en HTML & CSS, publié avec GitHub Pages." />
+    <meta property="og:image" content="images/profile-picture.png" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card-white text-center">
+        <img src="images/profile-picture.png" alt="Photo de profil" class="img-circle img-shadowed" id="logo" />
+        <h1>Salut, moi c’est Celina 👋</h1>
+        <p class="bio">
+          Je construis des pages web simples et propres en HTML & CSS. J’aime les designs minimalistes,
+          les interfaces claires, et apprendre en pratiquant.
+        </p>
+        <a class="btn-blue" href="#" target="_blank" rel="noopener">Découvrir mon projet</a>
+      </div>
+
+      <div class="card-white">
+        <h2>À propos</h2>
+        <p>
+          Sur ce profil, tu trouveras un exemple de mise en page avec des “cards”, un bouton,
+          une liste de liens sociaux, et un container responsive.
+        </p>
+      </div>
+
+      <div class="card-white">
+        <h2>Follow me</h2>
+        <ul class="list-inline">
+          <li><a href="#" target="_blank" rel="noopener">Twitter</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Medium</a></li>
+        </ul>
+      </div>
+
+      <div class="footer text-center">
+        <p>© 2025 — My Profile</p>
+      </div>
+    </div>
+  </body>
+</html>
+

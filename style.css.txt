@@ -1,0 +1,120 @@
+
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  color: #2c3e50;
+  background: #f7f7fb;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Container: centré sur desktop, full-width sur mobile via media queries */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Cards */
+.card-white {
+  background: white;
+  padding: 30px 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Profile image */
+#logo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.img-shadowed {
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Button */
+.btn-blue {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  color: white;
+  background: #2ecc71;
+  transition: background 0.3s ease;
+}
+
+.btn-blue:hover {
+  background: #27ae60;
+}
+
+/* Links */
+a {
+  color: #2c3e50;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #2ecc71;
+}
+
+/* Inline list (social) */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 0 10px;
+}
+
+/* Small text */
+.bio {
+  margin: 15px 0 10px;
+}
+
+/* Footer */
+.footer {
+  opacity: 0.7;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+    margin: 15px auto;
+  }
+
+  #logo {
+    width: 100px;
+    height: 100px;
+  }
+}
